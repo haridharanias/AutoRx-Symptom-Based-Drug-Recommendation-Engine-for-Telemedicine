@@ -1,0 +1,501 @@
+patient_id,symptoms,disease,recommended_drug
+1,"fever,fatigue,vomiting,runny_nose,body_pain,cough,chills",Flu,Paracetamol
+2,"fever,fatigue,body_pain,joint_pain,diarrhea,cough,chills",Flu,Paracetamol
+3,"fever,fatigue,runny_nose,body_pain,joint_pain,cough,chills",Flu,Paracetamol
+4,"nausea,cough,vomiting,diarrhea",Food Poisoning,ORS
+5,"runny_nose,rash,chest_pain,sore_throat",Allergy,Cetirizine
+6,"runny_nose,rash,sore_throat,loss_of_appetite",Allergy,Cetirizine
+7,"nausea,dizziness,headache,diarrhea",Migraine,Sumatriptan
+8,"nausea,sore_throat,vomiting,headache,diarrhea",Food Poisoning,ORS
+9,"runny_nose,cough,sore_throat,loss_of_appetite",Common Cold,Antihistamine
+10,"nausea,vomiting,loss_of_appetite,diarrhea,chills",Food Poisoning,ORS
+11,"runny_nose,rash,sore_throat",Allergy,Cetirizine
+12,"fever,sore_throat,runny_nose,rash,chest_pain",Allergy,Cetirizine
+13,"runny_nose,rash,sore_throat,headache",Allergy,Cetirizine
+14,"fatigue,fever,loss_of_appetite,shortness_of_breath,cough",COVID-19,Supportive Care
+15,"nausea,vomiting,dizziness,headache",Migraine,Sumatriptan
+16,"fever,fatigue,body_pain,joint_pain,cough,chills",Flu,Paracetamol
+17,"nausea,dizziness,headache,joint_pain,rash",Migraine,Sumatriptan
+18,"nausea,dizziness,headache,joint_pain,chest_pain",Migraine,Sumatriptan
+19,"nausea,fatigue,sore_throat,runny_nose,cough",Common Cold,Antihistamine
+20,"runny_nose,rash,sore_throat,joint_pain",Allergy,Cetirizine
+21,"rash,fatigue,fever,joint_pain",Arthritis,Ibuprofen
+22,"sore_throat,dizziness,vomiting,runny_nose,cough",Common Cold,Antihistamine
+23,"nausea,sore_throat,runny_nose,headache,cough",Common Cold,Antihistamine
+24,"fatigue,shortness_of_breath,joint_pain",Arthritis,Ibuprofen
+25,"nausea,fatigue,dizziness,headache",Migraine,Sumatriptan
+26,"fever,fatigue,runny_nose,body_pain,shortness_of_breath,cough,chills",Flu,Paracetamol
+27,"sore_throat,dizziness,runny_nose,diarrhea,cough",Common Cold,Antihistamine
+28,"rash,fatigue,joint_pain",Arthritis,Ibuprofen
+29,"sore_throat,dizziness,runny_nose,rash,cough",Common Cold,Antihistamine
+30,"nausea,fatigue,sore_throat,runny_nose,rash",Allergy,Cetirizine
+31,"runny_nose,rash,sore_throat,shortness_of_breath",Allergy,Cetirizine
+32,"chest_pain,fatigue,chills,joint_pain",Arthritis,Ibuprofen
+33,"sore_throat,vomiting,runny_nose,headache,cough",Common Cold,Antihistamine
+34,"fever,fatigue,body_pain,diarrhea,cough,chills",Flu,Paracetamol
+35,"fever,fatigue,dizziness,body_pain,cough,chills,chest_pain",Flu,Paracetamol
+36,"fever,fatigue,body_pain,joint_pain,cough,chills,chest_pain",Flu,Paracetamol
+37,"sore_throat,runny_nose,rash,cough,chest_pain",Common Cold,Antihistamine
+38,"fatigue,fever,loss_of_appetite,body_pain,shortness_of_breath,cough",COVID-19,Supportive Care
+39,"nausea,sore_throat,runny_nose,headache,cough",Common Cold,Antihistamine
+40,"fever,fatigue,sore_throat,body_pain,joint_pain,cough,chills",Flu,Paracetamol
+41,"nausea,vomiting,loss_of_appetite,runny_nose,diarrhea",Food Poisoning,ORS
+42,"fatigue,sore_throat,runny_nose,body_pain,cough",Common Cold,Antihistamine
+43,"fatigue,vomiting,shortness_of_breath,joint_pain",Arthritis,Ibuprofen
+44,"runny_nose,rash,cough,sore_throat",Common Cold,Antihistamine
+45,"runny_nose,cough,sore_throat,joint_pain",Common Cold,Antihistamine
+46,"sore_throat,runny_nose,joint_pain,rash,chills",Allergy,Cetirizine
+47,"nausea,fever,vomiting,sore_throat,diarrhea",Food Poisoning,ORS
+48,"nausea,fatigue,dizziness,headache,rash",Migraine,Sumatriptan
+49,"nausea,dizziness,headache,joint_pain",Migraine,Sumatriptan
+50,"fatigue,fever,body_pain,shortness_of_breath,cough",COVID-19,Supportive Care
+51,"fever,fatigue,body_pain,shortness_of_breath,cough,chills",Flu,Paracetamol
+52,"sore_throat,vomiting,runny_nose,rash,chills",Allergy,Cetirizine
+53,"fever,fatigue,sore_throat,loss_of_appetite,body_pain,cough,chills",Flu,Paracetamol
+54,"runny_nose,cough,sore_throat,fatigue",Common Cold,Antihistamine
+55,"nausea,vomiting,dizziness,headache",Migraine,Sumatriptan
+56,"nausea,fatigue,dizziness,headache,diarrhea",Migraine,Sumatriptan
+57,"fever,fatigue,body_pain,shortness_of_breath,rash,cough,chills",Flu,Paracetamol
+58,"nausea,fever,fatigue,vomiting,body_pain,cough,chills",Flu,Paracetamol
+59,"nausea,fever,dizziness,runny_nose,headache",Migraine,Sumatriptan
+60,"fatigue,shortness_of_breath,headache,joint_pain",Arthritis,Ibuprofen
+61,"sore_throat,dizziness,runny_nose,cough,chills",Common Cold,Antihistamine
+62,"nausea,sore_throat,runny_nose,diarrhea,cough",Common Cold,Antihistamine
+63,"nausea,sore_throat,vomiting,diarrhea",Food Poisoning,ORS
+64,"nausea,vomiting,headache,joint_pain,diarrhea",Food Poisoning,ORS
+65,"fever,sore_throat,fatigue,runny_nose,rash",Allergy,Cetirizine
+66,"fever,fatigue,sore_throat,body_pain,headache,cough,chills",Flu,Paracetamol
+67,"sore_throat,runny_nose,headache,joint_pain,cough",Common Cold,Antihistamine
+68,"fatigue,cough,joint_pain",Arthritis,Ibuprofen
+69,"nausea,cough,vomiting,diarrhea",Food Poisoning,ORS
+70,"fatigue,fever,dizziness,shortness_of_breath,headache,cough",COVID-19,Supportive Care
+71,"nausea,sore_throat,runny_nose,cough,chest_pain",Common Cold,Antihistamine
+72,"fatigue,cough,joint_pain,diarrhea",Arthritis,Ibuprofen
+73,"fatigue,sore_throat,vomiting,runny_nose,rash",Allergy,Cetirizine
+74,"nausea,vomiting,shortness_of_breath,joint_pain,diarrhea",Food Poisoning,ORS
+75,"nausea,vomiting,body_pain,shortness_of_breath,diarrhea",Food Poisoning,ORS
+76,"runny_nose,rash,sore_throat,vomiting",Allergy,Cetirizine
+77,"runny_nose,nausea,vomiting,diarrhea",Food Poisoning,ORS
+78,"nausea,dizziness,body_pain,headache,shortness_of_breath",Migraine,Sumatriptan
+79,"nausea,dizziness,headache,diarrhea,cough",Migraine,Sumatriptan
+80,"nausea,fatigue,dizziness,loss_of_appetite,headache",Migraine,Sumatriptan
+81,"fatigue,fever,shortness_of_breath,joint_pain,cough,chest_pain",COVID-19,Supportive Care
+82,"fatigue,sore_throat,runny_nose,joint_pain,rash",Allergy,Cetirizine
+83,"runny_nose,cough,sore_throat,diarrhea",Common Cold,Antihistamine
+84,"fatigue,fever,runny_nose,shortness_of_breath,cough,chills",COVID-19,Supportive Care
+85,"runny_nose,fatigue,chills,joint_pain",Arthritis,Ibuprofen
+86,"sore_throat,loss_of_appetite,runny_nose,headache,rash",Allergy,Cetirizine
+87,"chest_pain,fatigue,sore_throat,joint_pain",Arthritis,Ibuprofen
+88,"nausea,chest_pain,vomiting,diarrhea",Food Poisoning,ORS
+89,"fatigue,fever,vomiting,shortness_of_breath,diarrhea,cough",COVID-19,Supportive Care
+90,"nausea,sore_throat,runny_nose,shortness_of_breath,rash",Allergy,Cetirizine
+91,"chest_pain,fatigue,joint_pain",Arthritis,Ibuprofen
+92,"fatigue,sore_throat,chills,joint_pain",Arthritis,Ibuprofen
+93,"sore_throat,dizziness,loss_of_appetite,runny_nose,rash",Allergy,Cetirizine
+94,"fatigue,fever,body_pain,shortness_of_breath,cough,chills",COVID-19,Supportive Care
+95,"nausea,dizziness,headache,loss_of_appetite",Migraine,Sumatriptan
+96,"fatigue,fever,body_pain,shortness_of_breath,cough",COVID-19,Supportive Care
+97,"nausea,vomiting,dizziness,runny_nose,diarrhea",Food Poisoning,ORS
+98,"fever,fatigue,dizziness,body_pain,shortness_of_breath,cough,chills",Flu,Paracetamol
+99,"nausea,fatigue,headache,joint_pain",Arthritis,Ibuprofen
+100,"nausea,sore_throat,runny_nose,rash,chest_pain",Allergy,Cetirizine
+101,"sore_throat,dizziness,loss_of_appetite,runny_nose,rash",Allergy,Cetirizine
+102,"runny_nose,cough,sore_throat",Common Cold,Antihistamine
+103,"sore_throat,runny_nose,shortness_of_breath,rash,chills",Allergy,Cetirizine
+104,"fatigue,fever,vomiting,shortness_of_breath,cough",COVID-19,Supportive Care
+105,"fever,fatigue,runny_nose,body_pain,headache,cough,chills",Flu,Paracetamol
+106,"sore_throat,loss_of_appetite,runny_nose,rash,chills",Allergy,Cetirizine
+107,"nausea,vomiting,dizziness,diarrhea",Food Poisoning,ORS
+108,"nausea,fatigue,fever,shortness_of_breath,rash,cough",COVID-19,Supportive Care
+109,"fever,fatigue,body_pain,diarrhea,cough,chills",Flu,Paracetamol
+110,"nausea,dizziness,headache,shortness_of_breath,diarrhea",Migraine,Sumatriptan
+111,"rash,fatigue,headache,joint_pain",Arthritis,Ibuprofen
+112,"rash,nausea,dizziness,headache",Migraine,Sumatriptan
+113,"nausea,fever,vomiting,loss_of_appetite,diarrhea",Food Poisoning,ORS
+114,"nausea,sore_throat,dizziness,loss_of_appetite,headache",Migraine,Sumatriptan
+115,"nausea,vomiting,dizziness,headache,joint_pain",Migraine,Sumatriptan
+116,"fatigue,sore_throat,runny_nose,diarrhea,rash",Allergy,Cetirizine
+117,"fatigue,fever,shortness_of_breath,joint_pain,cough,chills",COVID-19,Supportive Care
+118,"runny_nose,nausea,cough,sore_throat",Common Cold,Antihistamine
+119,"runny_nose,rash,cough,sore_throat",Common Cold,Antihistamine
+120,"runny_nose,rash,sore_throat,nausea",Allergy,Cetirizine
+121,"nausea,fatigue,vomiting,diarrhea,chills",Food Poisoning,ORS
+122,"sore_throat,runny_nose,rash,chills,chest_pain",Allergy,Cetirizine
+123,"runny_nose,rash,sore_throat,shortness_of_breath",Allergy,Cetirizine
+124,"fatigue,fever,shortness_of_breath,rash,cough,chills",COVID-19,Supportive Care
+125,"nausea,dizziness,headache,cough,chills",Migraine,Sumatriptan
+126,"nausea,fatigue,fever,shortness_of_breath,joint_pain,cough",COVID-19,Supportive Care
+127,"fatigue,sore_throat,runny_nose,diarrhea,cough",Common Cold,Antihistamine
+128,"nausea,dizziness,loss_of_appetite,headache,rash",Migraine,Sumatriptan
+129,"fatigue,fever,cough,shortness_of_breath",COVID-19,Supportive Care
+130,"fever,sore_throat,runny_nose,rash,cough",Common Cold,Antihistamine
+131,"fatigue,sore_throat,runny_nose,diarrhea,rash",Allergy,Cetirizine
+132,"fever,fatigue,headache,joint_pain",Arthritis,Ibuprofen
+133,"nausea,vomiting,body_pain,diarrhea,cough",Food Poisoning,ORS
+134,"fever,fatigue,vomiting,body_pain,cough,chills,chest_pain",Flu,Paracetamol
+135,"sore_throat,vomiting,runny_nose,joint_pain,rash",Allergy,Cetirizine
+136,"fatigue,fever,shortness_of_breath,cough,chills,chest_pain",COVID-19,Supportive Care
+137,"nausea,sore_throat,dizziness,headache,chills",Migraine,Sumatriptan
+138,"fatigue,fever,sore_throat,shortness_of_breath,diarrhea,cough",COVID-19,Supportive Care
+139,"nausea,vomiting,headache,diarrhea",Food Poisoning,ORS
+140,"sore_throat,runny_nose,diarrhea,cough,chest_pain",Common Cold,Antihistamine
+141,"sore_throat,runny_nose,joint_pain,rash,cough",Allergy,Cetirizine
+142,"fever,fatigue,loss_of_appetite,body_pain,shortness_of_breath,cough,chills",Flu,Paracetamol
+143,"fatigue,fever,runny_nose,shortness_of_breath,cough",COVID-19,Supportive Care
+144,"fatigue,joint_pain,body_pain",Arthritis,Ibuprofen
+145,"sore_throat,runny_nose,headache,shortness_of_breath,rash",Allergy,Cetirizine
+146,"chest_pain,fatigue,loss_of_appetite,joint_pain",Arthritis,Ibuprofen
+147,"nausea,vomiting,dizziness,joint_pain,diarrhea",Food Poisoning,ORS
+148,"nausea,dizziness,headache,diarrhea",Migraine,Sumatriptan
+149,"nausea,vomiting,body_pain,diarrhea,chest_pain",Food Poisoning,ORS
+150,"nausea,vomiting,runny_nose,diarrhea,rash",Food Poisoning,ORS
+151,"chest_pain,fatigue,fever,joint_pain",Arthritis,Ibuprofen
+152,"nausea,sore_throat,dizziness,headache",Migraine,Sumatriptan
+153,"nausea,vomiting,dizziness,headache,chills",Migraine,Sumatriptan
+154,"nausea,vomiting,dizziness,headache",Migraine,Sumatriptan
+155,"runny_nose,nausea,dizziness,headache",Migraine,Sumatriptan
+156,"fever,fatigue,body_pain,cough,chills",Flu,Paracetamol
+157,"nausea,fatigue,sore_throat,runny_nose,rash",Allergy,Cetirizine
+158,"fever,sore_throat,runny_nose,diarrhea,cough",Common Cold,Antihistamine
+159,"nausea,sore_throat,vomiting,headache,diarrhea",Food Poisoning,ORS
+160,"fatigue,fever,shortness_of_breath,diarrhea,cough",COVID-19,Supportive Care
+161,"fatigue,shortness_of_breath,joint_pain,diarrhea",Arthritis,Ibuprofen
+162,"runny_nose,rash,sore_throat,chills",Allergy,Cetirizine
+163,"fatigue,cough,dizziness,joint_pain",Arthritis,Ibuprofen
+164,"nausea,fatigue,fever,vomiting,shortness_of_breath,cough",COVID-19,Supportive Care
+165,"fever,fatigue,body_pain,diarrhea,cough,chills",Flu,Paracetamol
+166,"nausea,dizziness,headache,joint_pain",Migraine,Sumatriptan
+167,"sore_throat,runny_nose,joint_pain,cough,chest_pain",Common Cold,Antihistamine
+168,"fatigue,fever,body_pain,shortness_of_breath,joint_pain,cough",COVID-19,Supportive Care
+169,"sore_throat,runny_nose,shortness_of_breath,cough,chest_pain",Common Cold,Antihistamine
+170,"runny_nose,nausea,cough,sore_throat",Common Cold,Antihistamine
+171,"nausea,fever,dizziness,headache,shortness_of_breath",Migraine,Sumatriptan
+172,"runny_nose,rash,sore_throat,joint_pain",Allergy,Cetirizine
+173,"runny_nose,fever,cough,sore_throat",Common Cold,Antihistamine
+174,"runny_nose,cough,sore_throat,fatigue",Common Cold,Antihistamine
+175,"nausea,sore_throat,dizziness,headache,shortness_of_breath",Migraine,Sumatriptan
+176,"fever,fatigue,joint_pain",Arthritis,Ibuprofen
+177,"sore_throat,vomiting,runny_nose,rash,cough",Allergy,Cetirizine
+178,"runny_nose,cough,sore_throat,headache",Common Cold,Antihistamine
+179,"fatigue,fever,sore_throat,shortness_of_breath,diarrhea,cough",COVID-19,Supportive Care
+180,"chest_pain,fatigue,sore_throat,joint_pain",Arthritis,Ibuprofen
+181,"runny_nose,cough,sore_throat,dizziness",Common Cold,Antihistamine
+182,"fatigue,fever,shortness_of_breath,headache,diarrhea,cough",COVID-19,Supportive Care
+183,"runny_nose,cough,sore_throat,chills",Common Cold,Antihistamine
+184,"sore_throat,runny_nose,headache,rash,cough",Allergy,Cetirizine
+185,"sore_throat,runny_nose,body_pain,diarrhea,rash",Allergy,Cetirizine
+186,"fever,fatigue,runny_nose,body_pain,shortness_of_breath,cough,chills",Flu,Paracetamol
+187,"fatigue,fever,shortness_of_breath,headache,cough",COVID-19,Supportive Care
+188,"nausea,fatigue,vomiting,dizziness,diarrhea",Food Poisoning,ORS
+189,"nausea,fatigue,fever,vomiting,shortness_of_breath,cough",COVID-19,Supportive Care
+190,"nausea,vomiting,shortness_of_breath,diarrhea,rash",Food Poisoning,ORS
+191,"nausea,fatigue,dizziness,body_pain,headache",Migraine,Sumatriptan
+192,"fever,sore_throat,runny_nose,rash,cough",Common Cold,Antihistamine
+193,"sore_throat,runny_nose,shortness_of_breath,headache,cough",Common Cold,Antihistamine
+194,"fatigue,fever,cough,shortness_of_breath",COVID-19,Supportive Care
+195,"nausea,vomiting,shortness_of_breath,diarrhea,rash",Food Poisoning,ORS
+196,"nausea,vomiting,shortness_of_breath,diarrhea,chest_pain",Food Poisoning,ORS
+197,"runny_nose,cough,sore_throat,diarrhea",Common Cold,Antihistamine
+198,"nausea,vomiting,shortness_of_breath,diarrhea,rash",Food Poisoning,ORS
+199,"nausea,fever,fatigue,sore_throat,body_pain,cough,chills",Flu,Paracetamol
+200,"runny_nose,cough,sore_throat,loss_of_appetite",Common Cold,Antihistamine
+201,"fatigue,fever,dizziness,shortness_of_breath,cough",COVID-19,Supportive Care
+202,"nausea,dizziness,headache",Migraine,Sumatriptan
+203,"nausea,dizziness,loss_of_appetite,headache,diarrhea",Migraine,Sumatriptan
+204,"nausea,vomiting,diarrhea,cough,chills",Food Poisoning,ORS
+205,"fever,fatigue,vomiting,body_pain,cough,chills",Flu,Paracetamol
+206,"runny_nose,rash,cough,sore_throat",Common Cold,Antihistamine
+207,"fever,fatigue,body_pain,cough,chills",Flu,Paracetamol
+208,"nausea,body_pain,vomiting,diarrhea",Food Poisoning,ORS
+209,"runny_nose,rash,sore_throat,chills",Allergy,Cetirizine
+210,"fever,fatigue,runny_nose,body_pain,shortness_of_breath,cough,chills",Flu,Paracetamol
+211,"fatigue,sore_throat,chills,joint_pain",Arthritis,Ibuprofen
+212,"nausea,dizziness,headache,shortness_of_breath",Migraine,Sumatriptan
+213,"runny_nose,rash,sore_throat,joint_pain",Allergy,Cetirizine
+214,"nausea,chills,dizziness,headache",Migraine,Sumatriptan
+215,"fatigue,fever,loss_of_appetite,shortness_of_breath,rash,cough",COVID-19,Supportive Care
+216,"runny_nose,rash,sore_throat,nausea",Allergy,Cetirizine
+217,"nausea,vomiting,diarrhea,rash,cough",Food Poisoning,ORS
+218,"fatigue,cough,headache,joint_pain",Arthritis,Ibuprofen
+219,"fatigue,cough,loss_of_appetite,joint_pain",Arthritis,Ibuprofen
+220,"fatigue,fever,dizziness,shortness_of_breath,cough,chest_pain",COVID-19,Supportive Care
+221,"runny_nose,rash,sore_throat,headache",Allergy,Cetirizine
+222,"nausea,fatigue,sore_throat,runny_nose,cough",Common Cold,Antihistamine
+223,"nausea,vomiting,joint_pain,diarrhea,cough",Food Poisoning,ORS
+224,"nausea,fatigue,sore_throat,runny_nose,cough",Common Cold,Antihistamine
+225,"runny_nose,rash,sore_throat,joint_pain",Allergy,Cetirizine
+226,"fever,sore_throat,loss_of_appetite,runny_nose,rash",Allergy,Cetirizine
+227,"fever,fatigue,body_pain,headache,joint_pain,cough,chills",Flu,Paracetamol
+228,"fever,fatigue,body_pain,joint_pain,cough,chills",Flu,Paracetamol
+229,"fever,fatigue,joint_pain",Arthritis,Ibuprofen
+230,"sore_throat,vomiting,loss_of_appetite,runny_nose,rash",Allergy,Cetirizine
+231,"runny_nose,rash,fatigue,sore_throat",Allergy,Cetirizine
+232,"nausea,dizziness,headache,shortness_of_breath,rash",Migraine,Sumatriptan
+233,"fever,fatigue,sore_throat,body_pain,cough,chills",Flu,Paracetamol
+234,"fever,fatigue,body_pain,shortness_of_breath,cough,chills",Flu,Paracetamol
+235,"nausea,vomiting,shortness_of_breath,diarrhea",Food Poisoning,ORS
+236,"sore_throat,runny_nose,headache,rash,chest_pain",Allergy,Cetirizine
+237,"nausea,cough,dizziness,headache",Migraine,Sumatriptan
+238,"nausea,fatigue,vomiting,diarrhea,rash",Food Poisoning,ORS
+239,"nausea,vomiting,headache,diarrhea",Food Poisoning,ORS
+240,"fatigue,fever,shortness_of_breath,diarrhea,rash,cough",COVID-19,Supportive Care
+241,"fatigue,dizziness,headache,joint_pain",Arthritis,Ibuprofen
+242,"fever,fatigue,chills,joint_pain",Arthritis,Ibuprofen
+243,"nausea,dizziness,headache,rash,chills",Migraine,Sumatriptan
+244,"nausea,fatigue,sore_throat,runny_nose,rash",Allergy,Cetirizine
+245,"fever,fatigue,runny_nose,body_pain,joint_pain,cough,chills",Flu,Paracetamol
+246,"fatigue,fever,body_pain,shortness_of_breath,cough",COVID-19,Supportive Care
+247,"runny_nose,rash,sore_throat",Allergy,Cetirizine
+248,"runny_nose,rash,sore_throat,dizziness",Allergy,Cetirizine
+249,"fatigue,sore_throat,fever,shortness_of_breath,headache,cough",COVID-19,Supportive Care
+250,"fatigue,fever,loss_of_appetite,shortness_of_breath,cough",COVID-19,Supportive Care
+251,"nausea,fatigue,sore_throat,runny_nose,rash",Allergy,Cetirizine
+252,"chest_pain,fatigue,joint_pain",Arthritis,Ibuprofen
+253,"fatigue,fever,runny_nose,shortness_of_breath,diarrhea,cough",COVID-19,Supportive Care
+254,"fatigue,dizziness,joint_pain",Arthritis,Ibuprofen
+255,"nausea,vomiting,shortness_of_breath,diarrhea",Food Poisoning,ORS
+256,"fever,fatigue,loss_of_appetite,body_pain,cough,chills",Flu,Paracetamol
+257,"fatigue,fever,body_pain,shortness_of_breath,rash,cough",COVID-19,Supportive Care
+258,"nausea,vomiting,body_pain,diarrhea,rash",Food Poisoning,ORS
+259,"nausea,fatigue,vomiting,loss_of_appetite,diarrhea",Food Poisoning,ORS
+260,"runny_nose,rash,sore_throat,loss_of_appetite",Allergy,Cetirizine
+261,"fever,fatigue,body_pain,cough,chills,chest_pain",Flu,Paracetamol
+262,"rash,fatigue,joint_pain",Arthritis,Ibuprofen
+263,"runny_nose,cough,sore_throat,fatigue",Common Cold,Antihistamine
+264,"fatigue,fever,loss_of_appetite,shortness_of_breath,cough",COVID-19,Supportive Care
+265,"rash,nausea,vomiting,diarrhea",Food Poisoning,ORS
+266,"fatigue,sore_throat,dizziness,runny_nose,rash",Allergy,Cetirizine
+267,"sore_throat,loss_of_appetite,runny_nose,rash,chest_pain",Allergy,Cetirizine
+268,"nausea,dizziness,loss_of_appetite,headache,chills",Migraine,Sumatriptan
+269,"nausea,sore_throat,runny_nose,rash,cough",Allergy,Cetirizine
+270,"nausea,sore_throat,runny_nose,cough,chills",Common Cold,Antihistamine
+271,"nausea,dizziness,headache,shortness_of_breath",Migraine,Sumatriptan
+272,"fatigue,diarrhea,joint_pain,body_pain",Arthritis,Ibuprofen
+273,"runny_nose,fatigue,joint_pain",Arthritis,Ibuprofen
+274,"nausea,dizziness,headache,joint_pain",Migraine,Sumatriptan
+275,"sore_throat,runny_nose,body_pain,cough,chills",Common Cold,Antihistamine
+276,"fatigue,loss_of_appetite,shortness_of_breath,joint_pain",Arthritis,Ibuprofen
+277,"fatigue,fever,sore_throat,loss_of_appetite,shortness_of_breath,cough",COVID-19,Supportive Care
+278,"fatigue,sore_throat,runny_nose,cough,chills",Common Cold,Antihistamine
+279,"sore_throat,vomiting,runny_nose,shortness_of_breath,rash",Allergy,Cetirizine
+280,"runny_nose,rash,fatigue,sore_throat",Allergy,Cetirizine
+281,"runny_nose,rash,sore_throat,dizziness",Allergy,Cetirizine
+282,"runny_nose,rash,sore_throat,headache",Allergy,Cetirizine
+283,"sore_throat,dizziness,runny_nose,shortness_of_breath,cough",Common Cold,Antihistamine
+284,"fatigue,sore_throat,vomiting,runny_nose,cough",Common Cold,Antihistamine
+285,"fever,fatigue,sore_throat,body_pain,diarrhea,cough,chills",Flu,Paracetamol
+286,"nausea,fever,vomiting,dizziness,diarrhea",Food Poisoning,ORS
+287,"runny_nose,cough,sore_throat,vomiting",Common Cold,Antihistamine
+288,"nausea,fatigue,dizziness,headache,diarrhea",Migraine,Sumatriptan
+289,"runny_nose,fatigue,joint_pain,body_pain",Arthritis,Ibuprofen
+290,"nausea,vomiting,headache,diarrhea",Food Poisoning,ORS
+291,"nausea,cough,vomiting,diarrhea",Food Poisoning,ORS
+292,"fever,sore_throat,runny_nose,cough,chest_pain",Common Cold,Antihistamine
+293,"fever,sore_throat,runny_nose,rash,chest_pain",Allergy,Cetirizine
+294,"nausea,fatigue,joint_pain,body_pain",Arthritis,Ibuprofen
+295,"fatigue,fever,vomiting,loss_of_appetite,shortness_of_breath,cough",COVID-19,Supportive Care
+296,"runny_nose,nausea,fatigue,joint_pain",Arthritis,Ibuprofen
+297,"fever,fatigue,vomiting,body_pain,cough,chills",Flu,Paracetamol
+298,"fatigue,fever,shortness_of_breath,headache,cough",COVID-19,Supportive Care
+299,"sore_throat,runny_nose,rash,chills,chest_pain",Allergy,Cetirizine
+300,"fatigue,fever,cough,shortness_of_breath",COVID-19,Supportive Care
+301,"nausea,fatigue,joint_pain",Arthritis,Ibuprofen
+302,"nausea,vomiting,headache,diarrhea",Food Poisoning,ORS
+303,"nausea,fatigue,fever,shortness_of_breath,cough,chest_pain",COVID-19,Supportive Care
+304,"nausea,fever,dizziness,headache,diarrhea",Migraine,Sumatriptan
+305,"nausea,dizziness,headache,diarrhea,rash",Migraine,Sumatriptan
+306,"nausea,dizziness,headache,shortness_of_breath,chest_pain",Migraine,Sumatriptan
+307,"nausea,dizziness,headache,shortness_of_breath,diarrhea",Migraine,Sumatriptan
+308,"fever,fatigue,dizziness,body_pain,cough,chills",Flu,Paracetamol
+309,"fever,fatigue,sore_throat,body_pain,headache,cough,chills",Flu,Paracetamol
+310,"nausea,vomiting,joint_pain,diarrhea,cough",Food Poisoning,ORS
+311,"nausea,fatigue,joint_pain,body_pain",Arthritis,Ibuprofen
+312,"nausea,fatigue,dizziness,joint_pain",Arthritis,Ibuprofen
+313,"fatigue,fever,shortness_of_breath,cough,chest_pain",COVID-19,Supportive Care
+314,"sore_throat,dizziness,vomiting,runny_nose,rash",Allergy,Cetirizine
+315,"nausea,sore_throat,runny_nose,diarrhea,cough",Common Cold,Antihistamine
+316,"sore_throat,runny_nose,joint_pain,cough,chills",Common Cold,Antihistamine
+317,"nausea,sore_throat,runny_nose,shortness_of_breath,cough",Common Cold,Antihistamine
+318,"fatigue,fever,loss_of_appetite,shortness_of_breath,cough,chest_pain",COVID-19,Supportive Care
+319,"fever,fatigue,loss_of_appetite,body_pain,cough,chills,chest_pain",Flu,Paracetamol
+320,"nausea,fatigue,dizziness,headache,joint_pain",Migraine,Sumatriptan
+321,"nausea,fever,sore_throat,dizziness,headache",Migraine,Sumatriptan
+322,"nausea,fatigue,vomiting,loss_of_appetite,diarrhea",Food Poisoning,ORS
+323,"runny_nose,cough,sore_throat,fatigue",Common Cold,Antihistamine
+324,"fatigue,fever,shortness_of_breath,cough,chills,chest_pain",COVID-19,Supportive Care
+325,"fatigue,fever,runny_nose,shortness_of_breath,cough,chest_pain",COVID-19,Supportive Care
+326,"nausea,fatigue,fever,shortness_of_breath,rash,cough",COVID-19,Supportive Care
+327,"runny_nose,chest_pain,cough,sore_throat",Common Cold,Antihistamine
+328,"nausea,dizziness,headache,shortness_of_breath,cough",Migraine,Sumatriptan
+329,"sore_throat,loss_of_appetite,runny_nose,rash,cough",Allergy,Cetirizine
+330,"nausea,fatigue,vomiting,diarrhea",Food Poisoning,ORS
+331,"fever,fatigue,body_pain,cough,chills,chest_pain",Flu,Paracetamol
+332,"nausea,sore_throat,vomiting,diarrhea",Food Poisoning,ORS
+333,"fever,fatigue,body_pain,cough,chills,chest_pain",Flu,Paracetamol
+334,"nausea,vomiting,loss_of_appetite,diarrhea,cough",Food Poisoning,ORS
+335,"fatigue,cough,chills,joint_pain",Arthritis,Ibuprofen
+336,"fatigue,fever,vomiting,body_pain,shortness_of_breath,cough",COVID-19,Supportive Care
+337,"nausea,dizziness,runny_nose,headache,cough",Migraine,Sumatriptan
+338,"fatigue,fever,shortness_of_breath,headache,cough,chills",COVID-19,Supportive Care
+339,"sore_throat,vomiting,runny_nose,diarrhea,cough",Common Cold,Antihistamine
+340,"nausea,sore_throat,runny_nose,cough,chest_pain",Common Cold,Antihistamine
+341,"nausea,sore_throat,runny_nose,rash,chills",Allergy,Cetirizine
+342,"fever,sore_throat,vomiting,runny_nose,cough",Common Cold,Antihistamine
+343,"rash,nausea,vomiting,diarrhea",Food Poisoning,ORS
+344,"nausea,vomiting,diarrhea,rash,cough",Food Poisoning,ORS
+345,"sore_throat,runny_nose,body_pain,cough,chills",Common Cold,Antihistamine
+346,"sore_throat,runny_nose,headache,cough,chest_pain",Common Cold,Antihistamine
+347,"fatigue,fever,body_pain,shortness_of_breath,rash,cough",COVID-19,Supportive Care
+348,"nausea,fever,dizziness,headache,chest_pain",Migraine,Sumatriptan
+349,"sore_throat,runny_nose,diarrhea,cough,chills",Common Cold,Antihistamine
+350,"fever,fatigue,vomiting,body_pain,headache,cough,chills",Flu,Paracetamol
+351,"nausea,vomiting,body_pain,diarrhea,chest_pain",Food Poisoning,ORS
+352,"nausea,dizziness,headache,rash,cough",Migraine,Sumatriptan
+353,"runny_nose,rash,cough,sore_throat",Common Cold,Antihistamine
+354,"fatigue,dizziness,joint_pain",Arthritis,Ibuprofen
+355,"runny_nose,cough,sore_throat,loss_of_appetite",Common Cold,Antihistamine
+356,"nausea,dizziness,headache,rash,chills",Migraine,Sumatriptan
+357,"sore_throat,runny_nose,headache,diarrhea,cough",Common Cold,Antihistamine
+358,"runny_nose,rash,sore_throat",Allergy,Cetirizine
+359,"nausea,sore_throat,vomiting,runny_nose,diarrhea",Food Poisoning,ORS
+360,"nausea,dizziness,headache,diarrhea,chest_pain",Migraine,Sumatriptan
+361,"fatigue,fever,shortness_of_breath,cough,chest_pain",COVID-19,Supportive Care
+362,"sore_throat,runny_nose,shortness_of_breath,cough,chills",Common Cold,Antihistamine
+363,"nausea,vomiting,chills,diarrhea",Food Poisoning,ORS
+364,"runny_nose,chest_pain,cough,sore_throat",Common Cold,Antihistamine
+365,"runny_nose,rash,cough,sore_throat",Allergy,Cetirizine
+366,"nausea,vomiting,dizziness,headache",Migraine,Sumatriptan
+367,"fatigue,headache,joint_pain",Arthritis,Ibuprofen
+368,"runny_nose,rash,fatigue,sore_throat",Allergy,Cetirizine
+369,"fever,fatigue,body_pain,diarrhea,rash,cough,chills",Flu,Paracetamol
+370,"fever,fatigue,runny_nose,body_pain,diarrhea,cough,chills",Flu,Paracetamol
+371,"fatigue,fever,shortness_of_breath,joint_pain,cough",COVID-19,Supportive Care
+372,"nausea,fatigue,fever,sore_throat,shortness_of_breath,cough",COVID-19,Supportive Care
+373,"fatigue,loss_of_appetite,chills,joint_pain",Arthritis,Ibuprofen
+374,"runny_nose,nausea,vomiting,diarrhea",Food Poisoning,ORS
+375,"fatigue,fever,shortness_of_breath,headache,joint_pain,cough",COVID-19,Supportive Care
+376,"runny_nose,rash,fever,sore_throat",Allergy,Cetirizine
+377,"fatigue,fever,shortness_of_breath,joint_pain,diarrhea,cough",COVID-19,Supportive Care
+378,"nausea,fever,fatigue,dizziness,headache",Migraine,Sumatriptan
+379,"nausea,fatigue,dizziness,joint_pain",Arthritis,Ibuprofen
+380,"fever,fatigue,loss_of_appetite,body_pain,cough,chills",Flu,Paracetamol
+381,"fever,fatigue,dizziness,body_pain,headache,cough,chills",Flu,Paracetamol
+382,"runny_nose,rash,sore_throat,vomiting",Allergy,Cetirizine
+383,"fever,fatigue,loss_of_appetite,body_pain,joint_pain,cough,chills",Flu,Paracetamol
+384,"nausea,fatigue,fever,shortness_of_breath,cough",COVID-19,Supportive Care
+385,"nausea,fever,dizziness,headache,chest_pain",Migraine,Sumatriptan
+386,"nausea,dizziness,runny_nose,headache,diarrhea",Migraine,Sumatriptan
+387,"rash,fatigue,chills,joint_pain",Arthritis,Ibuprofen
+388,"nausea,vomiting,headache,diarrhea,chills",Food Poisoning,ORS
+389,"nausea,vomiting,headache,joint_pain,diarrhea",Food Poisoning,ORS
+390,"sore_throat,dizziness,runny_nose,headache,rash",Allergy,Cetirizine
+391,"nausea,dizziness,headache,diarrhea,chest_pain",Migraine,Sumatriptan
+392,"fatigue,fever,vomiting,body_pain,shortness_of_breath,cough",COVID-19,Supportive Care
+393,"nausea,fatigue,dizziness,headache,shortness_of_breath",Migraine,Sumatriptan
+394,"fever,fatigue,loss_of_appetite,body_pain,cough,chills",Flu,Paracetamol
+395,"sore_throat,runny_nose,rash,cough,chest_pain",Allergy,Cetirizine
+396,"sore_throat,vomiting,runny_nose,body_pain,cough",Common Cold,Antihistamine
+397,"sore_throat,vomiting,runny_nose,diarrhea,cough",Common Cold,Antihistamine
+398,"rash,fatigue,vomiting,joint_pain",Arthritis,Ibuprofen
+399,"runny_nose,fatigue,joint_pain,body_pain",Arthritis,Ibuprofen
+400,"fatigue,fever,vomiting,shortness_of_breath,cough",COVID-19,Supportive Care
+401,"sore_throat,dizziness,vomiting,runny_nose,rash",Allergy,Cetirizine
+402,"nausea,vomiting,dizziness,joint_pain,diarrhea",Food Poisoning,ORS
+403,"nausea,sore_throat,runny_nose,body_pain,rash",Allergy,Cetirizine
+404,"nausea,sore_throat,dizziness,runny_nose,cough",Common Cold,Antihistamine
+405,"sore_throat,vomiting,runny_nose,diarrhea,rash",Allergy,Cetirizine
+406,"nausea,dizziness,headache,diarrhea,chest_pain",Migraine,Sumatriptan
+407,"fatigue,fever,shortness_of_breath,joint_pain,cough,chills",COVID-19,Supportive Care
+408,"fatigue,shortness_of_breath,joint_pain,body_pain",Arthritis,Ibuprofen
+409,"nausea,vomiting,loss_of_appetite,diarrhea,cough",Food Poisoning,ORS
+410,"fever,fatigue,body_pain,cough,chills",Flu,Paracetamol
+411,"nausea,dizziness,headache,shortness_of_breath,diarrhea",Migraine,Sumatriptan
+412,"fever,fatigue,vomiting,joint_pain",Arthritis,Ibuprofen
+413,"fatigue,fever,vomiting,shortness_of_breath,rash,cough",COVID-19,Supportive Care
+414,"fever,fatigue,body_pain,cough,chills",Flu,Paracetamol
+415,"fatigue,fever,shortness_of_breath,rash,cough",COVID-19,Supportive Care
+416,"nausea,fatigue,sore_throat,runny_nose,rash",Allergy,Cetirizine
+417,"sore_throat,loss_of_appetite,runny_nose,joint_pain,cough",Common Cold,Antihistamine
+418,"nausea,sore_throat,runny_nose,headache,rash",Allergy,Cetirizine
+419,"fatigue,cough,joint_pain",Arthritis,Ibuprofen
+420,"nausea,vomiting,loss_of_appetite,headache,diarrhea",Food Poisoning,ORS
+421,"nausea,fever,fatigue,loss_of_appetite,body_pain,cough,chills",Flu,Paracetamol
+422,"nausea,fatigue,vomiting,diarrhea,chest_pain",Food Poisoning,ORS
+423,"fever,fatigue,vomiting,body_pain,cough,chills,chest_pain",Flu,Paracetamol
+424,"fatigue,fever,shortness_of_breath,cough,chest_pain",COVID-19,Supportive Care
+425,"nausea,vomiting,shortness_of_breath,diarrhea",Food Poisoning,ORS
+426,"rash,nausea,vomiting,diarrhea",Food Poisoning,ORS
+427,"rash,fatigue,dizziness,joint_pain",Arthritis,Ibuprofen
+428,"fatigue,fever,loss_of_appetite,shortness_of_breath,cough,chest_pain",COVID-19,Supportive Care
+429,"fever,fatigue,loss_of_appetite,body_pain,cough,chills",Flu,Paracetamol
+430,"fatigue,dizziness,headache,joint_pain",Arthritis,Ibuprofen
+431,"chest_pain,fatigue,headache,joint_pain",Arthritis,Ibuprofen
+432,"nausea,fatigue,chills,joint_pain",Arthritis,Ibuprofen
+433,"nausea,fever,fatigue,body_pain,diarrhea,cough,chills",Flu,Paracetamol
+434,"runny_nose,rash,sore_throat,headache",Allergy,Cetirizine
+435,"fever,fatigue,body_pain,headache,cough,chills",Flu,Paracetamol
+436,"runny_nose,rash,sore_throat,diarrhea",Allergy,Cetirizine
+437,"nausea,fatigue,dizziness,headache,rash",Migraine,Sumatriptan
+438,"fatigue,sore_throat,fever,vomiting,shortness_of_breath,cough",COVID-19,Supportive Care
+439,"fever,fatigue,joint_pain",Arthritis,Ibuprofen
+440,"fatigue,fever,dizziness,shortness_of_breath,cough",COVID-19,Supportive Care
+441,"fatigue,fever,shortness_of_breath,rash,cough,chest_pain",COVID-19,Supportive Care
+442,"chest_pain,fatigue,joint_pain",Arthritis,Ibuprofen
+443,"fever,fatigue,dizziness,runny_nose,body_pain,cough,chills",Flu,Paracetamol
+444,"fatigue,fever,shortness_of_breath,cough,chills,chest_pain",COVID-19,Supportive Care
+445,"nausea,cough,dizziness,headache",Migraine,Sumatriptan
+446,"runny_nose,cough,sore_throat,vomiting",Common Cold,Antihistamine
+447,"sore_throat,dizziness,runny_nose,rash,chills",Allergy,Cetirizine
+448,"nausea,sore_throat,dizziness,loss_of_appetite,headache",Migraine,Sumatriptan
+449,"fatigue,sore_throat,shortness_of_breath,joint_pain",Arthritis,Ibuprofen
+450,"fatigue,chills,headache,joint_pain",Arthritis,Ibuprofen
+451,"fever,fatigue,dizziness,body_pain,joint_pain,cough,chills",Flu,Paracetamol
+452,"nausea,vomiting,dizziness,diarrhea,cough",Food Poisoning,ORS
+453,"fatigue,fever,shortness_of_breath,rash,cough",COVID-19,Supportive Care
+454,"fever,sore_throat,runny_nose,rash,cough",Common Cold,Antihistamine
+455,"sore_throat,vomiting,runny_nose,diarrhea,cough",Common Cold,Antihistamine
+456,"nausea,fever,dizziness,headache,joint_pain",Migraine,Sumatriptan
+457,"fatigue,cough,joint_pain,diarrhea",Arthritis,Ibuprofen
+458,"sore_throat,runny_nose,joint_pain,rash,chills",Allergy,Cetirizine
+459,"runny_nose,cough,sore_throat,headache",Common Cold,Antihistamine
+460,"fever,fatigue,runny_nose,body_pain,cough,chills",Flu,Paracetamol
+461,"sore_throat,dizziness,vomiting,runny_nose,cough",Common Cold,Antihistamine
+462,"fatigue,sore_throat,dizziness,runny_nose,cough",Common Cold,Antihistamine
+463,"runny_nose,rash,sore_throat,shortness_of_breath",Allergy,Cetirizine
+464,"rash,fatigue,shortness_of_breath,joint_pain",Arthritis,Ibuprofen
+465,"nausea,sore_throat,loss_of_appetite,runny_nose,rash",Allergy,Cetirizine
+466,"nausea,fatigue,vomiting,diarrhea",Food Poisoning,ORS
+467,"fatigue,fever,shortness_of_breath,headache,rash,cough",COVID-19,Supportive Care
+468,"nausea,sore_throat,runny_nose,rash,chills",Allergy,Cetirizine
+469,"fatigue,fever,body_pain,shortness_of_breath,headache,cough",COVID-19,Supportive Care
+470,"fatigue,fever,vomiting,shortness_of_breath,cough",COVID-19,Supportive Care
+471,"fatigue,fever,body_pain,shortness_of_breath,cough,chest_pain",COVID-19,Supportive Care
+472,"fever,fatigue,runny_nose,body_pain,joint_pain,cough,chills",Flu,Paracetamol
+473,"nausea,fever,vomiting,diarrhea,chills",Food Poisoning,ORS
+474,"nausea,chest_pain,dizziness,headache",Migraine,Sumatriptan
+475,"runny_nose,cough,sore_throat,diarrhea",Common Cold,Antihistamine
+476,"fatigue,sore_throat,dizziness,runny_nose,rash",Allergy,Cetirizine
+477,"fatigue,fever,loss_of_appetite,body_pain,shortness_of_breath,cough",COVID-19,Supportive Care
+478,"fatigue,fever,vomiting,dizziness,shortness_of_breath,cough",COVID-19,Supportive Care
+479,"nausea,dizziness,headache",Migraine,Sumatriptan
+480,"fatigue,fever,runny_nose,shortness_of_breath,joint_pain,cough",COVID-19,Supportive Care
+481,"nausea,chills,dizziness,headache",Migraine,Sumatriptan
+482,"runny_nose,fever,cough,sore_throat",Common Cold,Antihistamine
+483,"sore_throat,runny_nose,joint_pain,rash,cough",Allergy,Cetirizine
+484,"fever,sore_throat,runny_nose,rash,chills",Allergy,Cetirizine
+485,"sore_throat,vomiting,runny_nose,body_pain,cough",Common Cold,Antihistamine
+486,"sore_throat,loss_of_appetite,runny_nose,rash,chills",Allergy,Cetirizine
+487,"fever,fatigue,body_pain,joint_pain,cough,chills",Flu,Paracetamol
+488,"runny_nose,rash,sore_throat,joint_pain",Allergy,Cetirizine
+489,"fatigue,vomiting,joint_pain",Arthritis,Ibuprofen
+490,"nausea,fatigue,vomiting,diarrhea",Food Poisoning,ORS
+491,"nausea,fatigue,fever,joint_pain",Arthritis,Ibuprofen
+492,"rash,fatigue,cough,joint_pain",Arthritis,Ibuprofen
+493,"nausea,sore_throat,runny_nose,body_pain,rash",Allergy,Cetirizine
+494,"nausea,dizziness,body_pain,headache,joint_pain",Migraine,Sumatriptan
+495,"fatigue,sore_throat,fever,vomiting,shortness_of_breath,cough",COVID-19,Supportive Care
+496,"runny_nose,rash,sore_throat,loss_of_appetite",Allergy,Cetirizine
+497,"nausea,fatigue,chest_pain,joint_pain",Arthritis,Ibuprofen
+498,"sore_throat,dizziness,runny_nose,headache,rash",Allergy,Cetirizine
+499,"sore_throat,dizziness,runny_nose,rash,chest_pain",Allergy,Cetirizine
+500,"fever,fatigue,nausea,joint_pain",Arthritis,Ibuprofen
